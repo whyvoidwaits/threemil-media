@@ -1,3 +1,3 @@
 ﻿# threemil-media
 
-Media files for @threemilrabbits posts.
+Media files for @gokmulrabbits posts.
